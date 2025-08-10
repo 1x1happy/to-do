@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.isDark {
+  background-color: rgb(104, 103, 103);
+  color: rgb(255, 255, 255);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0px 0px 1px black;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+
+  height: 30px;
+  padding: 15px;
+}
+.todo-container {
+  width: 500px;
+  height: 800px;
+
+  border-radius: 10px;
+  box-shadow: 0px 0px 8px black;
+}
+.todo-form {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 15px 20px 5px 20px;
+}
+.todo-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px rgb(179, 179, 179) solid;
+}
+.input-button {
+  margin-left: 10px;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px rgb(179, 179, 179) solid;
+}
+.task-container {
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+
+  display: flex;
+  justify-content: space-between;
+}
+.task {
+  display: flex;
+  justify-content: space-between;
+
+  margin: 20px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 0px 3px black;
+}
+.task-info {
+  display: flex;
+  align-items: center;
+}
+.task-button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px rgb(228, 228, 228) solid;
+}
+.todo-checkbox {
+  margin-right: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 20px;
+  height: 20px;
+  border: 2px solid #888;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.todo-checkbox:checked {
+  background-color: #4caf50;
+  border-color: #4caf50;
+}
+
+.todo-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.date {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+.date p {
+  margin-left: 10px;
+}
+.light-btn {
+  color: black;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
